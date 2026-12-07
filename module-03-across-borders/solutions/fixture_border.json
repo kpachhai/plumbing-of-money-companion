@@ -1,0 +1,454 @@
+{
+ "zones": {
+  "dollar": [
+   "Alder",
+   "Birch"
+  ],
+  "yen": [
+   "Kiri",
+   "Matsu"
+  ]
+ },
+ "intents": [
+  {
+   "id": 1,
+   "minute": 60,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c2",
+   "amount": 3266
+  },
+  {
+   "id": 2,
+   "minute": 68,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 2648
+  },
+  {
+   "id": 3,
+   "minute": 91,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 3977
+  },
+  {
+   "id": 4,
+   "minute": 123,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c3",
+   "amount": 4787
+  },
+  {
+   "id": 5,
+   "minute": 136,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c1",
+   "amount": 3950
+  },
+  {
+   "id": 6,
+   "minute": 159,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 3232
+  },
+  {
+   "id": 7,
+   "minute": 205,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 178
+  },
+  {
+   "id": 8,
+   "minute": 212,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c1",
+   "amount": 3308
+  },
+  {
+   "id": 9,
+   "minute": 258,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c2",
+   "amount": 1839
+  },
+  {
+   "id": 10,
+   "minute": 260,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 1362
+  },
+  {
+   "id": 11,
+   "minute": 269,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 4375
+  },
+  {
+   "id": 12,
+   "minute": 275,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c2",
+   "amount": 4088
+  },
+  {
+   "id": 13,
+   "minute": 363,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 1172
+  },
+  {
+   "id": 14,
+   "minute": 402,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c3",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c2",
+   "amount": 488
+  },
+  {
+   "id": 15,
+   "minute": 406,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c1",
+   "payee_zone": "dollar",
+   "payee_bank": "Birch",
+   "payee": "birch-c1",
+   "amount": 4876
+  },
+  {
+   "id": 16,
+   "minute": 417,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 2140
+  },
+  {
+   "id": 17,
+   "minute": 427,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 3812
+  },
+  {
+   "id": 18,
+   "minute": 471,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 192
+  },
+  {
+   "id": 19,
+   "minute": 526,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 663
+  },
+  {
+   "id": 20,
+   "minute": 526,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Birch",
+   "payee": "birch-c2",
+   "amount": 3889
+  },
+  {
+   "id": 21,
+   "minute": 552,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c1",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c2",
+   "amount": 4826
+  },
+  {
+   "id": 22,
+   "minute": 636,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c3",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c1",
+   "amount": 4637
+  },
+  {
+   "id": 23,
+   "minute": 648,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 432
+  },
+  {
+   "id": 24,
+   "minute": 653,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c3",
+   "amount": 3112
+  },
+  {
+   "id": 25,
+   "minute": 689,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c2",
+   "amount": 1066
+  },
+  {
+   "id": 26,
+   "minute": 701,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c1",
+   "payee_zone": "dollar",
+   "payee_bank": "Birch",
+   "payee": "birch-c2",
+   "amount": 2152
+  },
+  {
+   "id": 27,
+   "minute": 753,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c3",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 1489
+  },
+  {
+   "id": 28,
+   "minute": 768,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c1",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 2310
+  },
+  {
+   "id": 29,
+   "minute": 776,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 1046
+  },
+  {
+   "id": 30,
+   "minute": 833,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 2467
+  },
+  {
+   "id": 31,
+   "minute": 858,
+   "payer_zone": "yen",
+   "payer_bank": "Kiri",
+   "payer": "kiri-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Birch",
+   "payee": "birch-c1",
+   "amount": 103
+  },
+  {
+   "id": 32,
+   "minute": 926,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c3",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c1",
+   "amount": 4293
+  },
+  {
+   "id": 33,
+   "minute": 950,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c3",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c3",
+   "amount": 2014
+  },
+  {
+   "id": 34,
+   "minute": 974,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c1",
+   "amount": 842
+  },
+  {
+   "id": 35,
+   "minute": 1082,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c1",
+   "amount": 346
+  },
+  {
+   "id": 36,
+   "minute": 1103,
+   "payer_zone": "dollar",
+   "payer_bank": "Birch",
+   "payer": "birch-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c3",
+   "amount": 222
+  },
+  {
+   "id": 37,
+   "minute": 1108,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c2",
+   "payee_zone": "yen",
+   "payee_bank": "Kiri",
+   "payee": "kiri-c2",
+   "amount": 282
+  },
+  {
+   "id": 38,
+   "minute": 1196,
+   "payer_zone": "dollar",
+   "payer_bank": "Alder",
+   "payer": "alder-c1",
+   "payee_zone": "yen",
+   "payee_bank": "Matsu",
+   "payee": "matsu-c2",
+   "amount": 2654
+  },
+  {
+   "id": 39,
+   "minute": 1249,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c2",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c1",
+   "amount": 838
+  },
+  {
+   "id": 40,
+   "minute": 1311,
+   "payer_zone": "yen",
+   "payer_bank": "Matsu",
+   "payer": "matsu-c1",
+   "payee_zone": "dollar",
+   "payee_bank": "Alder",
+   "payee": "alder-c2",
+   "amount": 2378
+  }
+ ]
+}
