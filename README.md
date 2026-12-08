@@ -1,6 +1,6 @@
 # The Plumbing of Money: companion code
 
-Every runnable file from [The Plumbing of Money](https://the-plumbing-of-money-course.netlify.app),
+Every runnable file from [The Plumbing of Money](https://money.biblio.guru),
 a free course on how money actually moves. Starters to fill in, solutions to check
 yourself against, and the small double-entry library the whole course is built on.
 
